@@ -14,12 +14,12 @@
 ],
 "source_code_url": "https://github.com/wekan/wekan",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wekan.webp",
-"stargazers_count": 21160,
-"updated_at": "2026-11-09",
+"stargazers_count": 21175,
+"updated_at": "2026-11-22",
 "archived": false,
 "current_release": {
-"tag": "v13.04",
-"published_at": "2026-11-09"
+"tag": "v13.28",
+"published_at": "2026-11-22"
 },
 "commit_history": {
 "2025-12": 97,
@@ -33,7 +33,7 @@
 "2026-08": 4647,
 "2026-09": 9247,
 "2026-10": 7288,
-"2026-11": 317
+"2026-11": 1114
 }
 },
 "wger-project/wger": {
@@ -53,8 +53,8 @@
 "source_code_url": "https://github.com/wger-project/wger",
 "demo_url": "https://wger.de/en/dashboard",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wger.webp",
-"stargazers_count": 7255,
-"updated_at": "2026-11-08",
+"stargazers_count": 7309,
+"updated_at": "2026-11-21",
 "archived": false,
 "current_release": {
 "tag": "2.7",
@@ -72,7 +72,7 @@
 "2026-08": 240,
 "2026-09": 52,
 "2026-10": 120,
-"2026-11": 59
+"2026-11": 76
 }
 },
 "chocobozzz/peertube": {
@@ -90,8 +90,8 @@
 ],
 "source_code_url": "https://github.com/Chocobozzz/PeerTube",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/peertube.webp",
-"stargazers_count": 15395,
-"updated_at": "2026-11-09",
+"stargazers_count": 15422,
+"updated_at": "2026-11-20",
 "archived": false,
 "current_release": {
 "tag": "v8.3.2",
@@ -109,7 +109,7 @@
 "2026-08": 234,
 "2026-09": 74,
 "2026-10": 203,
-"2026-11": 52
+"2026-11": 176
 }
 },
 "advplyr/audiobookshelf": {
@@ -131,12 +131,12 @@
 "source_code_url": "https://github.com/advplyr/audiobookshelf",
 "related_software_url": "https://github.com/advplyr/audiobookshelf-app",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/audiobookshelf.webp",
-"stargazers_count": 14963,
-"updated_at": "2026-11-09",
+"stargazers_count": 15095,
+"updated_at": "2026-11-19",
 "archived": false,
 "current_release": {
-"tag": "v2.37.2",
-"published_at": "2026-10-23"
+"tag": "v2.38.0",
+"published_at": "2026-11-17"
 },
 "commit_history": {
 "2025-12": 45,
@@ -150,7 +150,7 @@
 "2026-08": 37,
 "2026-09": 80,
 "2026-10": 16,
-"2026-11": 14
+"2026-11": 54
 }
 },
 "lemmynet/lemmy": {
@@ -169,12 +169,12 @@
 ],
 "source_code_url": "https://github.com/LemmyNet/lemmy",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/lemmy.webp",
-"stargazers_count": 14669,
-"updated_at": "2026-11-06",
+"stargazers_count": 14687,
+"updated_at": "2026-11-21",
 "archived": false,
 "current_release": {
-"tag": "1.0.0-beta.3",
-"published_at": "2026-10-29"
+"tag": "0.19.21",
+"published_at": "2026-10-26"
 },
 "commit_history": {
 "2025-12": 59,
@@ -188,7 +188,7 @@
 "2026-08": 11,
 "2026-09": 17,
 "2026-10": 34,
-"2026-11": 6
+"2026-11": 16
 }
 },
 "syncthing/syncthing": {
@@ -208,8 +208,8 @@
 ],
 "source_code_url": "https://github.com/syncthing/syncthing",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/syncthing.webp",
-"stargazers_count": 90295,
-"updated_at": "2026-11-09",
+"stargazers_count": 90723,
+"updated_at": "2026-11-21",
 "archived": false,
 "current_release": {
 "tag": "v2.1.7",
@@ -227,7 +227,7 @@
 "2026-08": 17,
 "2026-09": 16,
 "2026-10": 20,
-"2026-11": 2
+"2026-11": 5
 }
 },
 "home-assistant/core": {
@@ -247,12 +247,12 @@
 "source_code_url": "https://github.com/home-assistant/core",
 "demo_url": "https://home-assistant.io/demo/",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/home-assistant.webp",
-"stargazers_count": 92113,
-"updated_at": "2026-11-10",
+"stargazers_count": 92555,
+"updated_at": "2026-11-23",
 "archived": false,
 "current_release": {
-"tag": "2026.11.1",
-"published_at": "2026-11-09"
+"tag": "2026.11.2",
+"published_at": "2026-11-16"
 },
 "commit_history": {
 "2025-12": 1379,
@@ -266,7 +266,7 @@
 "2026-08": 2235,
 "2026-09": 1749,
 "2026-10": 4555,
-"2026-11": 1163
+"2026-11": 2468
 }
 },
 "luanti-org/luanti": {
@@ -288,8 +288,8 @@
 ],
 "source_code_url": "https://github.com/luanti-org/luanti",
 "archived": false,
-"stargazers_count": 13843,
-"updated_at": "2026-11-09",
+"stargazers_count": 13886,
+"updated_at": "2026-11-20",
 "current_release": {
 "tag": "5.18.0",
 "published_at": "2026-10-29"
@@ -306,7 +306,7 @@
 "2026-08": 147,
 "2026-09": 52,
 "2026-10": 119,
-"2026-11": 26
+"2026-11": 40
 }
 },
 "zulip/zulip": {
@@ -324,12 +324,12 @@
 ],
 "source_code_url": "https://github.com/zulip/zulip",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/zulip.webp",
-"stargazers_count": 26198,
-"updated_at": "2026-11-09",
+"stargazers_count": 26289,
+"updated_at": "2026-11-22",
 "archived": false,
 "current_release": {
-"tag": "13.0-rc2",
-"published_at": "2026-11-06"
+"tag": "13.3",
+"published_at": "2026-11-19"
 },
 "commit_history": {
 "2025-12": 530,
@@ -343,7 +343,7 @@
 "2026-08": 209,
 "2026-09": 280,
 "2026-10": 357,
-"2026-11": 41
+"2026-11": 152
 }
 },
 "jellyfin/jellyfin": {
@@ -365,8 +365,8 @@
 "demo_url": "https://demo.jellyfin.org/stable",
 "related_software_url": "https://github.com/awesome-jellyfin/awesome-jellyfin",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/jellyfin.webp",
-"stargazers_count": 59169,
-"updated_at": "2026-11-06",
+"stargazers_count": 59651,
+"updated_at": "2026-11-21",
 "archived": false,
 "current_release": {
 "tag": "v12.4",
@@ -382,9 +382,9 @@
 "2026-06": 216,
 "2026-07": 265,
 "2026-08": 332,
-"2026-09": 204,
-"2026-10": 78,
-"2026-11": 16
+"2026-09": 205,
+"2026-10": 87,
+"2026-11": 63
 }
 },
 "element-hq/element-web": {
@@ -402,12 +402,12 @@
 ],
 "source_code_url": "https://github.com/element-hq/element-web",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/element.webp",
-"stargazers_count": 13643,
-"updated_at": "2026-11-09",
+"stargazers_count": 13674,
+"updated_at": "2026-11-20",
 "archived": false,
 "current_release": {
-"tag": "v1.12.34-rc.1",
-"published_at": "2026-11-06"
+"tag": "v1.12.35",
+"published_at": "2026-11-12"
 },
 "commit_history": {
 "2025-12": 151,
@@ -421,7 +421,7 @@
 "2026-08": 225,
 "2026-09": 257,
 "2026-10": 214,
-"2026-11": 93
+"2026-11": 224
 }
 },
 "open-webui/open-webui": {
@@ -440,12 +440,12 @@
 "Generative Artificial Intelligence (GenAI)"
 ],
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/open-webui.webp",
-"stargazers_count": 158250,
-"updated_at": "2026-11-08",
+"stargazers_count": 159292,
+"updated_at": "2026-11-17",
 "archived": false,
 "current_release": {
-"tag": "v0.13.3",
-"published_at": "2026-11-08"
+"tag": "v0.13.4",
+"published_at": "2026-11-17"
 },
 "commit_history": {
 "2025-12": 322,
@@ -459,7 +459,7 @@
 "2026-08": 552,
 "2026-09": 508,
 "2026-10": 1252,
-"2026-11": 448
+"2026-11": 778
 }
 },
 "tryghost/ghost": {
@@ -477,12 +477,12 @@
 ],
 "source_code_url": "https://github.com/TryGhost/Ghost",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/ghost.webp",
-"stargazers_count": 55720,
-"updated_at": "2026-11-10",
+"stargazers_count": 55882,
+"updated_at": "2026-11-21",
 "archived": false,
 "current_release": {
-"tag": "v6.75.0",
-"published_at": "2026-11-04"
+"tag": "v6.78.0",
+"published_at": "2026-11-17"
 },
 "commit_history": {
 "2025-12": 172,
@@ -494,9 +494,9 @@
 "2026-06": 774,
 "2026-07": 708,
 "2026-08": 642,
-"2026-09": 631,
-"2026-10": 1110,
-"2026-11": 222
+"2026-09": 636,
+"2026-10": 1115,
+"2026-11": 687
 }
 },
 "go-vikunja/vikunja": {
@@ -516,8 +516,8 @@
 ],
 "demo_url": "https://try.vikunja.io/login",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/vikunja.webp",
-"stargazers_count": 6011,
-"updated_at": "2026-11-10",
+"stargazers_count": 6144,
+"updated_at": "2026-11-22",
 "archived": false,
 "current_release": {
 "tag": "v2.8.0",
@@ -531,7 +531,7 @@
 "2026-08": 455,
 "2026-09": 727,
 "2026-10": 484,
-"2026-11": 301
+"2026-11": 431
 }
 },
 "languagetool-org/languagetool": {
@@ -551,8 +551,8 @@
 ],
 "related_software_url": "https://languagetool.org/insights/post/product-windows-app/",
 "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/webp/languagetool.webp",
-"stargazers_count": 15243,
-"updated_at": "2026-11-10",
+"stargazers_count": 15290,
+"updated_at": "2026-11-22",
 "archived": false,
 "commit_history": {
 "2025-12": 174,
@@ -566,7 +566,7 @@
 "2026-08": 211,
 "2026-09": 140,
 "2026-10": 140,
-"2026-11": 64
+"2026-11": 166
 }
 },
 "onlyoffice/documentserver": {
@@ -585,8 +585,8 @@
 ],
 "source_code_url": "https://github.com/ONLYOFFICE/DocumentServer",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/onlyoffice.webp",
-"stargazers_count": 7104,
-"updated_at": "2026-10-26",
+"stargazers_count": 7157,
+"updated_at": "2026-11-13",
 "archived": false,
 "current_release": {
 "tag": "v10.0.0",
@@ -604,7 +604,7 @@
 "2026-08": 0,
 "2026-09": 0,
 "2026-10": 7,
-"2026-11": 0
+"2026-11": 1
 }
 },
 "haiwen/seafile": {
@@ -626,7 +626,7 @@
 ],
 "source_code_url": "https://github.com/haiwen/seafile",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/seafile.webp",
-"stargazers_count": 15441,
+"stargazers_count": 15486,
 "updated_at": "2026-10-16",
 "archived": false,
 "current_release": {
@@ -663,12 +663,12 @@
 ],
 "source_code_url": "https://github.com/bigbluebutton/bigbluebutton",
 "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/webp/bigbluebutton.webp",
-"stargazers_count": 9272,
-"updated_at": "2026-11-10",
+"stargazers_count": 9287,
+"updated_at": "2026-11-21",
 "archived": false,
 "current_release": {
-"tag": "v4.0.2",
-"published_at": "2026-11-06"
+"tag": "v4.0.3",
+"published_at": "2026-11-19"
 },
 "commit_history": {
 "2025-12": 133,
@@ -680,9 +680,9 @@
 "2026-06": 141,
 "2026-07": 168,
 "2026-08": 263,
-"2026-09": 329,
-"2026-10": 884,
-"2026-11": 204
+"2026-09": 331,
+"2026-10": 940,
+"2026-11": 473
 }
 },
 "photoprism/photoprism": {
@@ -702,8 +702,8 @@
 "source_code_url": "https://github.com/photoprism/photoprism",
 "demo_url": "https://demo.photoprism.app/library/browse",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/photoprism.webp",
-"stargazers_count": 40424,
-"updated_at": "2026-11-09",
+"stargazers_count": 40470,
+"updated_at": "2026-11-20",
 "archived": false,
 "current_release": {
 "tag": "261029-963b58c50",
@@ -721,7 +721,7 @@
 "2026-08": 437,
 "2026-09": 672,
 "2026-10": 836,
-"2026-11": 6
+"2026-11": 87
 }
 },
 "owncast/owncast": {
@@ -739,8 +739,8 @@
 ],
 "source_code_url": "https://github.com/owncast/owncast",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/owncast.webp",
-"stargazers_count": 11648,
-"updated_at": "2026-11-09",
+"stargazers_count": 11689,
+"updated_at": "2026-11-17",
 "archived": false,
 "current_release": {
 "tag": "v0.3.0",
@@ -758,7 +758,7 @@
 "2026-08": 63,
 "2026-09": 85,
 "2026-10": 42,
-"2026-11": 4
+"2026-11": 10
 }
 },
 "medusajs/medusa": {
@@ -776,12 +776,12 @@
 ],
 "source_code_url": "https://github.com/medusajs/medusa",
 "demo_url": "https://next.medusajs.com/",
-"stargazers_count": 37149,
-"updated_at": "2026-11-09",
+"stargazers_count": 37374,
+"updated_at": "2026-11-20",
 "archived": false,
 "current_release": {
-"tag": "v2.22.6",
-"published_at": "2026-11-09"
+"tag": "v2.23.0",
+"published_at": "2026-11-20"
 },
 "commit_history": {
 "2025-12": 163,
@@ -795,7 +795,7 @@
 "2026-08": 148,
 "2026-09": 223,
 "2026-10": 236,
-"2026-11": 106
+"2026-11": 255
 }
 },
 "ollama/ollama": {
@@ -814,12 +814,12 @@
 "Generative Artificial Intelligence (GenAI)"
 ],
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/ollama.webp",
-"stargazers_count": 186471,
-"updated_at": "2026-11-09",
+"stargazers_count": 187897,
+"updated_at": "2026-11-22",
 "archived": false,
 "current_release": {
-"tag": "v0.40.16",
-"published_at": "2026-11-09"
+"tag": "v0.40.17",
+"published_at": "2026-11-10"
 },
 "commit_history": {
 "2025-12": 78,
@@ -832,8 +832,8 @@
 "2026-07": 94,
 "2026-08": 104,
 "2026-09": 110,
-"2026-10": 153,
-"2026-11": 24
+"2026-10": 155,
+"2026-11": 52
 }
 },
 "n8n-io/n8n": {
@@ -852,12 +852,12 @@
 ],
 "source_code_url": "https://github.com/n8n-io/n8n",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/n8n.webp",
-"stargazers_count": 209959,
-"updated_at": "2026-11-10",
+"stargazers_count": 211855,
+"updated_at": "2026-11-23",
 "archived": false,
 "current_release": {
-"tag": "stable",
-"published_at": "2026-11-09"
+"tag": "n8n@2.48.7",
+"published_at": "2026-11-20"
 },
 "commit_history": {
 "2025-12": 497,
@@ -871,7 +871,7 @@
 "2026-08": 1116,
 "2026-09": 1437,
 "2026-10": 1679,
-"2026-11": 205
+"2026-11": 1101
 }
 },
 "iv-org/invidious": {
@@ -892,12 +892,12 @@
 "demo_url": "https://docs.invidious.io/instances/",
 "depends_3rdparty": true,
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/invidious.webp",
-"stargazers_count": 25908,
-"updated_at": "2026-11-05",
+"stargazers_count": 26141,
+"updated_at": "2026-11-14",
 "archived": false,
 "current_release": {
-"tag": "v2.20261103.0",
-"published_at": "2026-11-03"
+"tag": "v2.20261114.0",
+"published_at": "2026-11-14"
 },
 "commit_history": {
 "2025-12": 27,
@@ -911,7 +911,7 @@
 "2026-08": 101,
 "2026-09": 12,
 "2026-10": 42,
-"2026-11": 14
+"2026-11": 28
 }
 },
 "pi-hole/pi-hole": {
@@ -931,12 +931,12 @@
 ],
 "source_code_url": "https://github.com/pi-hole/pi-hole",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/pi-hole.webp",
-"stargazers_count": 61739,
-"updated_at": "2026-11-06",
+"stargazers_count": 62182,
+"updated_at": "2026-11-11",
 "archived": false,
 "current_release": {
-"tag": "v6.5",
-"published_at": "2026-10-17"
+"tag": "v6.6",
+"published_at": "2026-11-11"
 },
 "commit_history": {
 "2025-12": 11,
@@ -949,8 +949,8 @@
 "2026-07": 13,
 "2026-08": 20,
 "2026-09": 7,
-"2026-10": 44,
-"2026-11": 2
+"2026-10": 66,
+"2026-11": 25
 }
 },
 "outline/outline": {
@@ -970,12 +970,12 @@
 "source_code_url": "https://github.com/outline/outline",
 "depends_3rdparty": true,
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/outline.webp",
-"stargazers_count": 41217,
-"updated_at": "2026-11-10",
+"stargazers_count": 41337,
+"updated_at": "2026-11-21",
 "archived": false,
 "current_release": {
-"tag": "v1.12.0",
-"published_at": "2026-10-23"
+"tag": "v1.13.0",
+"published_at": "2026-11-15"
 },
 "commit_history": {
 "2025-12": 155,
@@ -989,7 +989,7 @@
 "2026-08": 262,
 "2026-09": 213,
 "2026-10": 392,
-"2026-11": 74
+"2026-11": 194
 }
 },
 "lichess-org/lila": {
@@ -1006,8 +1006,8 @@
 "Games"
 ],
 "source_code_url": "https://github.com/lichess-org/lila",
-"stargazers_count": 18962,
-"updated_at": "2026-11-09",
+"stargazers_count": 19007,
+"updated_at": "2026-11-22",
 "archived": false,
 "current_release": {
 "tag": "v1.1.0",
@@ -1025,7 +1025,7 @@
 "2026-08": 942,
 "2026-09": 1159,
 "2026-10": 1198,
-"2026-11": 240
+"2026-11": 546
 }
 },
 "cryptpad/cryptpad": {
@@ -1044,12 +1044,12 @@
 ],
 "source_code_url": "https://github.com/cryptpad/cryptpad",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/cryptpad.webp",
-"stargazers_count": 8062,
-"updated_at": "2026-11-09",
+"stargazers_count": 8097,
+"updated_at": "2026-11-10",
 "archived": false,
 "current_release": {
-"tag": "2026.10.0",
-"published_at": "2026-10-21"
+"tag": "2026.10.1",
+"published_at": "2026-11-10"
 },
 "commit_history": {
 "2025-12": 40,
@@ -1063,7 +1063,7 @@
 "2026-08": 120,
 "2026-09": 104,
 "2026-10": 89,
-"2026-11": 14
+"2026-11": 15
 }
 },
 "super-productivity/super-productivity": {
@@ -1081,12 +1081,12 @@
 "Task Management & To-do Lists"
 ],
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/super-productivity.webp",
-"stargazers_count": 23555,
-"updated_at": "2026-11-10",
+"stargazers_count": 23955,
+"updated_at": "2026-11-22",
 "archived": false,
 "current_release": {
-"tag": "v20.0.0",
-"published_at": "2026-11-06"
+"tag": "v20.1.0",
+"published_at": "2026-11-21"
 },
 "commit_history": {
 "2026-02": 485,
@@ -1098,7 +1098,7 @@
 "2026-08": 287,
 "2026-09": 296,
 "2026-10": 556,
-"2026-11": 168
+"2026-11": 378
 }
 },
 "actualbudget/actual": {
@@ -1116,8 +1116,8 @@
 "Money, Budgeting & Management"
 ],
 "source_code_url": "https://github.com/actualbudget/actual",
-"stargazers_count": 30129,
-"updated_at": "2026-11-09",
+"stargazers_count": 30412,
+"updated_at": "2026-11-22",
 "archived": false,
 "current_release": {
 "tag": "v26.11.0",
@@ -1135,7 +1135,7 @@
 "2026-08": 89,
 "2026-09": 82,
 "2026-10": 162,
-"2026-11": 57
+"2026-11": 136
 }
 },
 "mattermost/mattermost": {
@@ -1155,11 +1155,11 @@
 ],
 "source_code_url": "https://github.com/mattermost/mattermost",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mattermost.webp",
-"stargazers_count": 39565,
-"updated_at": "2026-11-10",
+"stargazers_count": 39692,
+"updated_at": "2026-11-21",
 "archived": false,
 "current_release": {
-"tag": "v12.1.0-rc4",
+"tag": "v12.1.0",
 "published_at": "2026-11-05"
 },
 "commit_history": {
@@ -1174,7 +1174,7 @@
 "2026-08": 170,
 "2026-09": 282,
 "2026-10": 296,
-"2026-11": 118
+"2026-11": 303
 }
 },
 "jitsi/jitsi-meet": {
@@ -1195,12 +1195,12 @@
 "source_code_url": "https://github.com/jitsi/jitsi-meet",
 "demo_url": "https://meet.jit.si",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/jitsi-meet.webp",
-"stargazers_count": 30210,
-"updated_at": "2026-11-10",
+"stargazers_count": 30280,
+"updated_at": "2026-11-21",
 "archived": false,
 "current_release": {
-"tag": "stable/jitsi-meet_11248",
-"published_at": "2026-09-14"
+"tag": "stable/jitsi-meet_11509",
+"published_at": "2026-11-16"
 },
 "commit_history": {
 "2025-12": 29,
@@ -1214,7 +1214,7 @@
 "2026-08": 62,
 "2026-09": 132,
 "2026-10": 151,
-"2026-11": 90
+"2026-11": 197
 }
 },
 "rocketchat/rocket.chat": {
@@ -1234,12 +1234,12 @@
 ],
 "source_code_url": "https://github.com/RocketChat/Rocket.Chat",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/rocket-chat.webp",
-"stargazers_count": 46384,
-"updated_at": "2026-11-10",
+"stargazers_count": 46592,
+"updated_at": "2026-11-21",
 "archived": false,
 "current_release": {
-"tag": "9.0.0-rc.8",
-"published_at": "2026-11-07"
+"tag": "9.0.0",
+"published_at": "2026-11-10"
 },
 "commit_history": {
 "2025-12": 303,
@@ -1253,7 +1253,7 @@
 "2026-08": 157,
 "2026-09": 195,
 "2026-10": 418,
-"2026-11": 82
+"2026-11": 258
 }
 },
 "bookwyrm-social/bookwyrm": {
@@ -1271,12 +1271,12 @@
 ],
 "source_code_url": "https://github.com/bookwyrm-social/bookwyrm",
 "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/webp/bookwyrm.webp",
-"stargazers_count": 2811,
-"updated_at": "2026-11-09",
+"stargazers_count": 2823,
+"updated_at": "2026-11-19",
 "archived": false,
 "current_release": {
-"tag": "v0.9.4",
-"published_at": "2026-10-29"
+"tag": "v0.9.5",
+"published_at": "2026-11-22"
 },
 "commit_history": {
 "2025-12": 44,
@@ -1289,8 +1289,8 @@
 "2026-07": 175,
 "2026-08": 105,
 "2026-09": 140,
-"2026-10": 122,
-"2026-11": 16
+"2026-10": 172,
+"2026-11": 24
 }
 },
 "searxng/searxng": {
@@ -1310,8 +1310,8 @@
 "source_code_url": "https://github.com/searxng/searxng/",
 "depends_3rdparty": true,
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/searxng.webp",
-"stargazers_count": 39401,
-"updated_at": "2026-11-09",
+"stargazers_count": 39794,
+"updated_at": "2026-11-21",
 "archived": false,
 "commit_history": {
 "2025-12": 55,
@@ -1325,7 +1325,7 @@
 "2026-08": 33,
 "2026-09": 123,
 "2026-10": 51,
-"2026-11": 17
+"2026-11": 51
 }
 },
 "dani-garcia/vaultwarden": {
@@ -1344,8 +1344,8 @@
 ],
 "source_code_url": "https://github.com/dani-garcia/vaultwarden",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/vaultwarden.webp",
-"stargazers_count": 70505,
-"updated_at": "2026-11-04",
+"stargazers_count": 71185,
+"updated_at": "2026-11-23",
 "archived": false,
 "current_release": {
 "tag": "1.37.5",
@@ -1363,7 +1363,7 @@
 "2026-08": 12,
 "2026-09": 25,
 "2026-10": 44,
-"2026-11": 8
+"2026-11": 32
 }
 },
 "laurent22/joplin": {
@@ -1381,12 +1381,12 @@
 ],
 "source_code_url": "https://github.com/laurent22/joplin",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/joplin.webp",
-"stargazers_count": 57121,
-"updated_at": "2026-11-10",
+"stargazers_count": 57311,
+"updated_at": "2026-11-22",
 "archived": false,
 "current_release": {
-"tag": "v3.7.22",
-"published_at": "2026-10-28"
+"tag": "v3.7.24",
+"published_at": "2026-11-19"
 },
 "commit_history": {
 "2025-12": 126,
@@ -1400,7 +1400,7 @@
 "2026-08": 162,
 "2026-09": 187,
 "2026-10": 135,
-"2026-11": 121
+"2026-11": 217
 }
 },
 "mastodon/mastodon": {
@@ -1419,12 +1419,12 @@
 "source_code_url": "https://github.com/mastodon/mastodon",
 "related_software_url": "https://github.com/hyperupcall/awesome-mastodon",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mastodon.webp",
-"stargazers_count": 50500,
-"updated_at": "2026-11-09",
+"stargazers_count": 50700,
+"updated_at": "2026-11-20",
 "archived": false,
 "current_release": {
-"tag": "v5.0.0-beta.1",
-"published_at": "2026-11-08"
+"tag": "v4.7.6",
+"published_at": "2026-11-19"
 },
 "commit_history": {
 "2025-12": 170,
@@ -1438,7 +1438,7 @@
 "2026-08": 205,
 "2026-09": 307,
 "2026-10": 447,
-"2026-11": 124
+"2026-11": 259
 }
 },
 "freshrss/freshrss": {
@@ -1458,8 +1458,8 @@
 "source_code_url": "https://github.com/FreshRSS/FreshRSS",
 "demo_url": "https://demo.freshrss.org/i/",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/freshrss.webp",
-"stargazers_count": 16543,
-"updated_at": "2026-11-10",
+"stargazers_count": 16653,
+"updated_at": "2026-11-22",
 "archived": false,
 "current_release": {
 "tag": "1.30.4",
@@ -1477,7 +1477,7 @@
 "2026-08": 52,
 "2026-09": 66,
 "2026-10": 96,
-"2026-11": 24
+"2026-11": 69
 }
 },
 "plankanban/planka": {
@@ -1498,7 +1498,7 @@
 "source_code_url": "https://github.com/plankanban/planka",
 "demo_url": "https://plankanban.github.io/planka/#/",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/planka.webp",
-"stargazers_count": 12672,
+"stargazers_count": 12703,
 "updated_at": "2026-11-06",
 "archived": false,
 "current_release": {
@@ -1534,12 +1534,12 @@
 "Communication - Social Networks and Forums"
 ],
 "source_code_url": "https://github.com/diaspora/diaspora",
-"stargazers_count": 13654,
-"updated_at": "2026-07-28",
+"stargazers_count": 13651,
+"updated_at": "2026-11-18",
 "archived": false,
 "current_release": {
-"tag": "v0.9.1.0",
-"published_at": "2026-04-07"
+"tag": "v0.10.1",
+"published_at": "2026-11-18"
 },
 "commit_history": {
 "2025-12": 0,
@@ -1553,7 +1553,7 @@
 "2026-08": 0,
 "2026-09": 0,
 "2026-10": 0,
-"2026-11": 0
+"2026-11": 14
 }
 },
 "friendica/friendica": {
@@ -1571,8 +1571,8 @@
 ],
 "source_code_url": "https://github.com/friendica/friendica",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/friendica.webp",
-"stargazers_count": 1700,
-"updated_at": "2026-11-06",
+"stargazers_count": 1704,
+"updated_at": "2026-11-22",
 "archived": false,
 "current_release": {
 "tag": "2026.05-1",
@@ -1589,7 +1589,7 @@
 "2026-08": 535,
 "2026-09": 224,
 "2026-10": 166,
-"2026-11": 20
+"2026-11": 88
 }
 },
 "apache/answer": {
@@ -1608,8 +1608,8 @@
 ],
 "source_code_url": "https://github.com/apache/answer",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/apache-answer.webp",
-"stargazers_count": 15713,
-"updated_at": "2026-09-22",
+"stargazers_count": 15717,
+"updated_at": "2026-11-19",
 "archived": false,
 "current_release": {
 "tag": "v2.0.3",
@@ -1627,7 +1627,7 @@
 "2026-08": 24,
 "2026-09": 16,
 "2026-10": 0,
-"2026-11": 0
+"2026-11": 1
 }
 },
 "libretranslate/libretranslate": {
@@ -1646,8 +1646,8 @@
 ],
 "source_code_url": "https://github.com/LibreTranslate/LibreTranslate",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/libretranslate.webp",
-"stargazers_count": 17418,
-"updated_at": "2026-10-26",
+"stargazers_count": 17823,
+"updated_at": "2026-11-14",
 "archived": false,
 "current_release": {
 "tag": "v1.9.6",
@@ -1665,7 +1665,7 @@
 "2026-08": 7,
 "2026-09": 5,
 "2026-10": 8,
-"2026-11": 0
+"2026-11": 2
 }
 },
 "immich-app/immich": {
@@ -1684,12 +1684,12 @@
 "source_code_url": "https://github.com/immich-app/immich",
 "demo_url": "https://github.com/immich-app/immich#demo",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/immich.webp",
-"stargazers_count": 118657,
-"updated_at": "2026-11-09",
+"stargazers_count": 119888,
+"updated_at": "2026-11-22",
 "archived": false,
 "current_release": {
-"tag": "v3.4.0-rc.3",
-"published_at": "2026-11-06"
+"tag": "v3.4.2",
+"published_at": "2026-11-18"
 },
 "commit_history": {
 "2025-12": 131,
@@ -1703,7 +1703,7 @@
 "2026-08": 252,
 "2026-09": 217,
 "2026-10": 287,
-"2026-11": 114
+"2026-11": 264
 }
 },
 "simplex-chat/simplex-chat": {
@@ -1721,12 +1721,12 @@
 ],
 "source_code_url": "https://github.com/simplex-chat/simplex-chat",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/simplex-chat.webp",
-"stargazers_count": 19673,
-"updated_at": "2026-10-21",
+"stargazers_count": 19746,
+"updated_at": "2026-11-21",
 "archived": false,
 "current_release": {
-"tag": "v7.1.2",
-"published_at": "2026-11-07"
+"tag": "v7.1.4",
+"published_at": "2026-11-14"
 },
 "commit_history": {
 "2025-12": 14,
@@ -1738,9 +1738,9 @@
 "2026-06": 104,
 "2026-07": 113,
 "2026-08": 25,
-"2026-09": 14,
-"2026-10": 7,
-"2026-11": 0
+"2026-09": 146,
+"2026-10": 198,
+"2026-11": 143
 }
 },
 "blakeblackshear/frigate": {
@@ -1760,12 +1760,12 @@
 ],
 "source_code_url": "https://github.com/blakeblackshear/frigate",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/frigate.webp",
-"stargazers_count": 37365,
-"updated_at": "2026-11-09",
+"stargazers_count": 37853,
+"updated_at": "2026-11-22",
 "archived": false,
 "current_release": {
-"tag": "v0.18.2",
-"published_at": "2026-10-15"
+"tag": "v0.18.3",
+"published_at": "2026-11-19"
 },
 "commit_history": {
 "2025-12": 109,
@@ -1779,7 +1779,7 @@
 "2026-08": 86,
 "2026-09": 290,
 "2026-10": 149,
-"2026-11": 92
+"2026-11": 185
 }
 },
 "usememos/memos": {
@@ -1799,12 +1799,12 @@
 "source_code_url": "https://github.com/usememos/memos",
 "demo_url": "https://demo.usememos.com/explore",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/memos.webp",
-"stargazers_count": 64368,
-"updated_at": "2026-11-09",
+"stargazers_count": 64647,
+"updated_at": "2026-11-23",
 "archived": false,
 "current_release": {
-"tag": "26.11.0",
-"published_at": "2026-11-01"
+"tag": "26.11.2",
+"published_at": "2026-11-22"
 },
 "commit_history": {
 "2025-12": 100,
@@ -1818,7 +1818,7 @@
 "2026-08": 77,
 "2026-09": 107,
 "2026-10": 88,
-"2026-11": 11
+"2026-11": 69
 }
 },
 "pixelfed/pixelfed": {
@@ -1836,8 +1836,8 @@
 ],
 "source_code_url": "https://github.com/pixelfed/pixelfed",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/pixelfed.webp",
-"stargazers_count": 7141,
-"updated_at": "2026-11-07",
+"stargazers_count": 7153,
+"updated_at": "2026-11-19",
 "archived": false,
 "current_release": {
 "tag": "v0.15.2",
@@ -1855,7 +1855,7 @@
 "2026-08": 645,
 "2026-09": 2432,
 "2026-10": 666,
-"2026-11": 197
+"2026-11": 303
 }
 },
 "penpot/penpot": {
@@ -1873,12 +1873,12 @@
 ],
 "source_code_url": "https://github.com/penpot/penpot",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/penpot.webp",
-"stargazers_count": 62229,
-"updated_at": "2026-11-09",
+"stargazers_count": 62647,
+"updated_at": "2026-11-20",
 "archived": false,
 "current_release": {
-"tag": "2.19.0",
-"published_at": "2026-11-09"
+"tag": "2.19.3",
+"published_at": "2026-11-18"
 },
 "commit_history": {
 "2025-12": 299,
@@ -1892,7 +1892,7 @@
 "2026-08": 293,
 "2026-09": 518,
 "2026-10": 477,
-"2026-11": 176
+"2026-11": 448
 }
 },
 "appflowy-io/appflowy": {
@@ -1912,12 +1912,12 @@
 ],
 "source_code_url": "https://github.com/AppFlowy-IO/appflowy",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/appflowy.webp",
-"stargazers_count": 78600,
+"stargazers_count": 79386,
 "updated_at": "2026-10-28",
 "archived": false,
 "current_release": {
-"tag": "0.15.0",
-"published_at": "2026-11-02"
+"tag": "0.15.1",
+"published_at": "2026-11-15"
 },
 "commit_history": {
 "2025-12": 0,
@@ -1951,12 +1951,12 @@
 ],
 "related_software_url": "https://lobehub.com/mcp",
 "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/webp/lobehub.webp",
-"stargazers_count": 84626,
-"updated_at": "2026-11-10",
+"stargazers_count": 86007,
+"updated_at": "2026-11-23",
 "archived": false,
 "current_release": {
-"tag": "v0.0.0-nightly.pr22563.38530",
-"published_at": "2026-11-07"
+"tag": "v2.3.5",
+"published_at": "2026-11-22"
 },
 "commit_history": {
 "2025-12": 546,
@@ -1970,7 +1970,7 @@
 "2026-08": 731,
 "2026-09": 928,
 "2026-10": 1320,
-"2026-11": 384
+"2026-11": 1053
 }
 },
 "ente/ente": {
@@ -1989,12 +1989,12 @@
 "tags": [
 "Photo Galleries"
 ],
-"stargazers_count": 30024,
-"updated_at": "2026-11-09",
+"stargazers_count": 30402,
+"updated_at": "2026-11-22",
 "archived": false,
 "current_release": {
-"tag": "photos-v1.3.69",
-"published_at": "2026-11-05"
+"tag": "ente-cli-v0.4.5",
+"published_at": "2026-11-18"
 },
 "commit_history": {
 "2025-12": 1240,
@@ -2008,7 +2008,7 @@
 "2026-08": 1964,
 "2026-09": 2155,
 "2026-10": 2242,
-"2026-11": 175
+"2026-11": 422
 }
 },
 "writefreely/writefreely": {
@@ -2026,8 +2026,8 @@
 ],
 "source_code_url": "https://github.com/writefreely/writefreely",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/writefreely.webp",
-"stargazers_count": 5288,
-"updated_at": "2026-11-09",
+"stargazers_count": 5297,
+"updated_at": "2026-11-20",
 "archived": false,
 "current_release": {
 "tag": "v0.17.3",
@@ -2043,9 +2043,9 @@
 "2026-06": 15,
 "2026-07": 43,
 "2026-08": 60,
-"2026-09": 6,
-"2026-10": 1,
-"2026-11": 15
+"2026-09": 9,
+"2026-10": 2,
+"2026-11": 31
 }
 },
 "nextcloud/server": {
@@ -2067,12 +2067,12 @@
 "related_software_url": "https://apps.nextcloud.com",
 "demo_url": "https://try.nextcloud.com/",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/nextcloud.webp",
-"stargazers_count": 37459,
-"updated_at": "2026-11-10",
+"stargazers_count": 37613,
+"updated_at": "2026-11-23",
 "archived": false,
 "current_release": {
-"tag": "v35.0.3rc1",
-"published_at": "2026-11-05"
+"tag": "v35.0.3",
+"published_at": "2026-11-12"
 },
 "commit_history": {
 "2025-12": 418,
@@ -2085,8 +2085,8 @@
 "2026-07": 712,
 "2026-08": 873,
 "2026-09": 919,
-"2026-10": 807,
-"2026-11": 315
+"2026-10": 813,
+"2026-11": 585
 }
 },
 "navidrome/navidrome": {
@@ -2106,8 +2106,8 @@
 "source_code_url": "https://github.com/navidrome/navidrome",
 "demo_url": "https://www.navidrome.org/demo",
 "related_software_url": "https://www.navidrome.org/docs/overview/#apps",
-"stargazers_count": 24617,
-"updated_at": "2026-11-09",
+"stargazers_count": 24906,
+"updated_at": "2026-11-23",
 "archived": false,
 "current_release": {
 "tag": "v0.64.2",
@@ -2125,7 +2125,7 @@
 "2026-08": 89,
 "2026-09": 108,
 "2026-10": 21,
-"2026-11": 12
+"2026-11": 78
 }
 },
 "huginn/huginn": {
@@ -2143,12 +2143,12 @@
 ],
 "source_code_url": "https://github.com/huginn/huginn",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/huginn.webp",
-"stargazers_count": 50461,
-"updated_at": "2026-11-09",
+"stargazers_count": 50611,
+"updated_at": "2026-11-21",
 "archived": false,
 "current_release": {
-"tag": "v2026.11.09",
-"published_at": "2026-11-09"
+"tag": "v2026.11.19",
+"published_at": "2026-11-19"
 },
 "commit_history": {
 "2025-12": 1,
@@ -2161,8 +2161,8 @@
 "2026-07": 26,
 "2026-08": 33,
 "2026-09": 74,
-"2026-10": 96,
-"2026-11": 23
+"2026-10": 97,
+"2026-11": 56
 }
 },
 "stirling-tools/stirling-pdf": {
@@ -2181,12 +2181,12 @@
 ],
 "source_code_url": "https://github.com/Stirling-Tools/Stirling-PDF",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/stirling-pdf.webp",
-"stargazers_count": 96172,
-"updated_at": "2026-11-09",
+"stargazers_count": 97255,
+"updated_at": "2026-11-22",
 "archived": false,
 "current_release": {
-"tag": "v3.3.0",
-"published_at": "2026-11-05"
+"tag": "v3.5.0",
+"published_at": "2026-11-22"
 },
 "commit_history": {
 "2025-12": 119,
@@ -2200,7 +2200,7 @@
 "2026-08": 305,
 "2026-09": 309,
 "2026-10": 181,
-"2026-11": 62
+"2026-11": 150
 }
 },
 "firefly-iii/firefly-iii": {
@@ -2220,12 +2220,12 @@
 "source_code_url": "https://github.com/firefly-iii/firefly-iii",
 "demo_url": "https://demo.firefly-iii.org/",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/firefly-iii.webp",
-"stargazers_count": 25189,
-"updated_at": "2026-10-26",
+"stargazers_count": 25317,
+"updated_at": "2026-11-14",
 "archived": false,
 "current_release": {
-"tag": "develop-20261109.2",
-"published_at": "2026-11-09"
+"tag": "v6.7.9",
+"published_at": "2026-10-11"
 },
 "commit_history": {
 "2025-12": 141,
@@ -2239,7 +2239,7 @@
 "2026-08": 237,
 "2026-09": 498,
 "2026-10": 200,
-"2026-11": 0
+"2026-11": 8
 }
 },
 "xbmc/xbmc": {
@@ -2258,12 +2258,12 @@
 ],
 "source_code_url": "https://github.com/xbmc/xbmc",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/kodi.webp",
-"stargazers_count": 21454,
-"updated_at": "2026-11-09",
+"stargazers_count": 21530,
+"updated_at": "2026-11-22",
 "archived": false,
 "current_release": {
-"tag": "22.0rc1-Piers",
-"published_at": "2026-09-27"
+"tag": "21.3-Omega",
+"published_at": "2025-10-31"
 },
 "commit_history": {
 "2025-12": 209,
@@ -2276,8 +2276,8 @@
 "2026-07": 336,
 "2026-08": 630,
 "2026-09": 652,
-"2026-10": 994,
-"2026-11": 224
+"2026-10": 1005,
+"2026-11": 674
 }
 },
 "saleor/saleor": {
@@ -2296,12 +2296,12 @@
 ],
 "source_code_url": "https://github.com/saleor/saleor",
 "demo_url": "https://demo.saleor.io/",
-"stargazers_count": 23519,
-"updated_at": "2026-11-06",
+"stargazers_count": 23595,
+"updated_at": "2026-11-20",
 "archived": false,
 "current_release": {
-"tag": "3.23.47",
-"published_at": "2026-11-03"
+"tag": "3.23.50",
+"published_at": "2026-11-17"
 },
 "commit_history": {
 "2025-12": 27,
@@ -2315,7 +2315,7 @@
 "2026-08": 47,
 "2026-09": 34,
 "2026-10": 35,
-"2026-11": 7
+"2026-11": 17
 }
 },
 "opf/openproject": {
@@ -2335,12 +2335,12 @@
 ],
 "source_code_url": "https://github.com/opf/openproject",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/openproject.webp",
-"stargazers_count": 17206,
-"updated_at": "2026-11-10",
+"stargazers_count": 17640,
+"updated_at": "2026-11-22",
 "archived": false,
 "current_release": {
-"tag": "v17.9.7",
-"published_at": "2026-11-09"
+"tag": "v17.8.3",
+"published_at": "2026-11-19"
 },
 "commit_history": {
 "2025-12": 761,
@@ -2353,8 +2353,8 @@
 "2026-07": 1724,
 "2026-08": 1413,
 "2026-09": 2747,
-"2026-10": 2528,
-"2026-11": 892
+"2026-10": 2533,
+"2026-11": 2387
 }
 },
 "makeplane/plane": {
@@ -2373,12 +2373,12 @@
 "source_code_url": "https://github.com/makeplane/plane",
 "demo_url": "https://app.plane.so",
 "icon_url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/plane.webp",
-"stargazers_count": 62224,
-"updated_at": "2026-11-03",
+"stargazers_count": 62994,
+"updated_at": "2026-11-20",
 "archived": false,
 "current_release": {
-"tag": "v1.4.3",
-"published_at": "2026-10-28"
+"tag": "v1.5.0",
+"published_at": "2026-11-16"
 },
 "commit_history": {
 "2025-12": 207,
@@ -2392,7 +2392,7 @@
 "2026-08": 42,
 "2026-09": 72,
 "2026-10": 91,
-"2026-11": 5
+"2026-11": 64
 }
 }
 }
